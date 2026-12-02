@@ -1,0 +1,19 @@
+{
+  "duration": 30,
+  "roster": [
+    "Sam",
+    "Nia"
+  ],
+  "agenda": [
+    {
+      "title": "Decide the headline",
+      "minutes": 20,
+      "owner": "Sam"
+    },
+    {
+      "title": "Confirm the date",
+      "minutes": 10,
+      "owner": "Nia"
+    }
+  ]
+}
